@@ -1,4 +1,5 @@
 # MicroAgent
+[![Run MicroAgent Unit Tests](https://github.com/BaseAnkit/MicroAgent/actions/workflows/tests.yml/badge.svg)](https://github.com/BaseAnkit/MicroAgent/actions/workflows/tests.yml)
 
 **A local-first, hybrid multimodal GUI automation agent for desktop workflows.**
 
