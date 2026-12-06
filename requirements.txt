@@ -1,0 +1,9 @@
+mss
+opencv-python
+pyautogui
+numpy
+Pillow
+torch
+torchvision
+transformers
+accelerate

@@ -1,0 +1,16 @@
+# Virtual environment
+venv/
+
+# Large model weights (too big for GitHub)
+*.gguf
+*.bin
+*.safetensors
+
+# Local database & test screenshots
+agent_memory.db
+*.jpg
+*.png
+
+# Python cache
+__pycache__/
+*.pyc
